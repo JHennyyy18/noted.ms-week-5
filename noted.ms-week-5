@@ -1,0 +1,70 @@
+WK 5
+Lecture Notes Week 5
+
+Guest 1: Dr. Colleen Morgan Background:
+Lecturer in Digital Archaeology and Heritage
+Got her start digitizing excavation photos for the Thomas and Nora Cole site in Texas 20 years ago.
+Aid Memoir Project 
+Explores digital recording and drawing in archaeology.
+Investigates what happens when traditional drawing disappears 
+Findings: Drawing is essential; it should not be abandoned but expanded
+OtherEyes Project 
+Examines avatars and ethics in archaeology.
+Questions whether it is ethical to create or inhabit digital avatars based on bioarchaeological remains
+Hard to convince funders that digital archaeology leads to new discoveries 
+Digital archaeology’s “playful” or exploratory nature can make it seem less serious to funders.
+The Black Trowel Collective
+Gives microgrants to archaeology students from underserved and historically wounded communities
+
+Guest 2: Dr. Ben Carter 
+Associate Professor of Anthropology.
+Works on charcoal production in 19th-century Pennsylvania, 
+Studies charcoal hearths
+Uses LiDAR data and GIS mapping to identify thousands of these hearths across Pennsylvania.
+Originally mapped manually with students.
+Now training machine learning models (with Dr. Graham’s student, Jeff Blackadder) to automate recognition.
+Publishes open data on Zenodo and maintains public websites like ironallentownpa.org.
+Initially attracted by the efficiency of digital tools for data recording.
+Later realized it’s not always efficient but allows for clean, precise, and shareable data.
+Challenges with Geospatial data 
+is difficult to manage, archive, and display online.
+Frustrated that many required data management plans in grants are poorly supported or treated as formalities.
+Inspired by his colleagues in digital archaeology (including Dr. Graham).
+
+
+
+
+
+
+
+
+Reading Notes
+
+1. “What Gets Counted, Counts”
+Data always reflect choices, what’s included or left out decides whose stories are seen or hidden.
+Data feminism asks: who benefits and who gets hurt by how data are collected and used?
+“What gets counted, counts”,  counting something gives it importance, while ignoring others erases them.
+Systems like censuses or algorithms often reinforce power imbalances (race, gender, class).
+Push for fairer data practices: focus on equity, transparency, and context instead of fake “objectivity.”
+2. “Ontologies of the Future and Interfaces for All”
+Old archaeological databases were rigid and based on Western ideas, leaving out community voices.
+The goal now is flexible databases that reflect different worldviews and cultural contexts.
+Involve local communities and non-specialists in creating and interpreting data.
+Interfaces aren’t neutral, they shape how people access and understand knowledge.
+Databases should be more than storage: they should be spaces for collaboration and shared storytelling.
+3. “Teaching Open Science”
+Open science means sharing data, code, and results so research is easier to access and verify.
+Archaeology struggles with this due to site protection, ownership, and outdated data formats.
+Teaching students how to publish and reuse data builds digital and ethical skills.
+Benefits: teamwork, better understanding of digital tools, and awareness of research ethics.
+Challenges: tech barriers, sensitive data, and few rewards for sharing.
+Example work: using real datasets, cleaning data, adding metadata, and uploading to repositories.
+4. “Theorising the Digital”
+A lot of digital archaeology focuses on tools, not theory 
+Digital tools change how archaeologists see and interpret the past.
+The digital isn’t just a method,  it shapes what we consider knowledge or evidence.
+Archaeologists should:
+Use critical theory and media studies.
+Acknowledge the political and emotional sides of digital work.
+Work across disciplines to rethink what archaeological knowledge means today.
+The goal: a more thoughtful and creative digital archaeology that understands its own foundations.
